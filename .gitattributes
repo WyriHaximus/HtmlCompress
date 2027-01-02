@@ -1,18 +1,6 @@
-# Set the default behavior, in case people don't have core.autocrlf set.
-* text eol=lf
-
-# These files are binary and should be left untouched
-# (binary is a macro for -text -diff)
-*.png binary
-*.jpg binary
-*.jpeg binary
-*.gif binary
-*.ico binary
-*.webp binary
-*.bmp binary
-*.ttf binary
-*.blp binary
-*.db2 binary
+# Git detects which files are text and stores those with LF line endings, binary files are left untouched.
+# Exceptions go in a `.gitattributes` in the directory of the files they are for, this file gets overwritten.
+* text=auto eol=lf
 
 # Ignoring files for distribution archieves
 .github/ export-ignore
@@ -34,3 +22,6 @@ README.md export-ignore
 
 # Diffing
 *.php diff=php
+*.yaml diff=yaml
+*.yml diff=yaml
+*.json5 diff=json
